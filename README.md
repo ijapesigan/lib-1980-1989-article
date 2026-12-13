@@ -1,7 +1,7 @@
 lib-1980-1989-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-12 18:08:19
+2026-12-13 04:29:44
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -176,11 +176,27 @@ Statistics*, *14*(4), 1298–1301.
 
 </div>
 
+<div id="ref-Chan-Tong-1987" class="csl-entry">
+
+Chan, K.-S., & Tong, H. (1987). A note on embedding a discrete parameter
+ARMA model in a continuous parameter ARMA model. *Journal of Time Series
+Analysis*, *8*(3), 277–281.
+<https://doi.org/10.1111/j.1467-9892.1987.tb00439.x>
+
+</div>
+
 <div id="ref-Chesher-Jewitt-1987" class="csl-entry">
 
 Chesher, A., & Jewitt, I. (1987). The bias of a heteroskedasticity
 consistent covariance matrix estimator. *Econometrica*, *55*(5), 1217.
 <https://doi.org/10.2307/1911269>
+
+</div>
+
+<div id="ref-Cicchetti-1984" class="csl-entry">
+
+Cicchetti, D. (1984). The emergence of developmental psychopathology.
+*Child Development*, *55*(1), 1–7. <https://doi.org/10.2307/1129830>
 
 </div>
 
@@ -696,6 +712,14 @@ equation models. *Sociological Methods & Research*, *16*(1), 155–176.
 Srivastava, M. S. (1986). Discussion: Jackknife, bootstrap and other
 resampling methods in regression analysis. *The Annals of Statistics*,
 *14*(4), 1331–1335. <https://doi.org/10.1214/aos/1176350157>
+
+</div>
+
+<div id="ref-Sroufe-Rutter-1984" class="csl-entry">
+
+Sroufe, L. A., & Rutter, M. (1984). The domain of developmental
+psychopathology. *Child Development*, *55*(1), 17–29.
+<https://doi.org/10.2307/1129832>
 
 </div>
 

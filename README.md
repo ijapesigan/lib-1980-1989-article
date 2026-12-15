@@ -1,7 +1,7 @@
 lib-1980-1989-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:43:00
+2026-12-15 20:06:47
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -404,6 +404,22 @@ resampling methods in regression analysis. *The Annals of Statistics*,
 
 </div>
 
+<div id="ref-Holland-1986" class="csl-entry">
+
+Holland, P. W. (1986). Statistics and causal inference: rejoinder.
+*Journal of the American Statistical Association*, *81*(396), 968–970.
+<https://doi.org/10.2307/2289069>
+
+</div>
+
+<div id="ref-Holland-1988" class="csl-entry">
+
+Holland, P. W. (1988). Causal inference, path analysis, and recursive
+structural equations models. *Sociological Methodology*, *18*, 449–484.
+<https://doi.org/10.2307/271055>
+
+</div>
+
 <div id="ref-James-Brett-1984" class="csl-entry">
 
 James, L. R., & Brett, J. M. (1984). Mediators, moderators, and tests
@@ -544,6 +560,14 @@ heteroskedasticity and autocorrelation consistent covariance matrix.
 
 </div>
 
+<div id="ref-Noble-Fields-1983" class="csl-entry">
+
+Noble, N. R., & Fields, T. W. (1983). Sunspots and cycles: comment.
+*Southern Economic Journal*, *50*(1), 251–254.
+<https://doi.org/10.2307/1058058>
+
+</div>
+
 <div id="ref-Olshen-1986" class="csl-entry">
 
 Olshen, R. A. (1986). Discussion: Jackknife, bootstrap and other
@@ -601,6 +625,14 @@ Rogosa, D. R. (1980). A critique of cross-lagged correlation.
 
 </div>
 
+<div id="ref-Rubin-1986" class="csl-entry">
+
+Rubin, D. B. (1986). Statistics and causal inference: Comment: Which ifs
+have causal answers. *Journal of the American Statistical Association*,
+*81*(396), 961–962. <https://doi.org/10.2307/2289065>
+
+</div>
+
 <div id="ref-Russell-1980" class="csl-entry">
 
 Russell, J. A. (1980). A circumplex model of affect. *Journal of
@@ -655,6 +687,14 @@ testing in multivariate analysis. *International Statistical Review*,
 Shapiro, A. (1986). Asymptotic theory of overparameterized structural
 models. *Journal of the American Statistical Association*, *81*(393),
 142. <https://doi.org/10.2307/2287981>
+
+</div>
+
+<div id="ref-Sheehan-Grieves-1982" class="csl-entry">
+
+Sheehan, R. G., & Grieves, R. (1982). Sunspots and cycles: A test of
+causation. *Southern Economic Journal*, *48*(3), 775–777.
+<https://doi.org/10.2307/1058669>
 
 </div>
 

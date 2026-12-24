@@ -1,7 +1,7 @@
 lib-1980-1989-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-18 00:23:44
+2026-12-24 02:00:36
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -138,6 +138,14 @@ Bollen, K. A., & Jackman, R. W. (1985). Regression diagnostics: An
 expository treatment of outliers and influential cases. *Sociological
 Methods & Research*, *13*(4), 510–542.
 <https://doi.org/10.1177/0049124185013004004>
+
+</div>
+
+<div id="ref-Bollerslev-1986" class="csl-entry">
+
+Bollerslev, T. (1986). Generalized autoregressive conditional
+heteroskedasticity. *Journal of Econometrics*, *31*(3), 307–327.
+<https://doi.org/10.1016/0304-4076(86)90063-1>
 
 </div>
 
@@ -323,6 +331,14 @@ accuracy. *Statistical Science*, *1*(1), 54–75.
 
 </div>
 
+<div id="ref-Engle-1982" class="csl-entry">
+
+Engle, R. F. (1982). Autoregressive conditional heteroscedasticity with
+estimates of the variance of United Kingdom inflation. *Econometrica*,
+*50*(4), 987–1007. <https://doi.org/10.2307/1912773>
+
+</div>
+
 <div id="ref-Felsenstein-1986" class="csl-entry">
 
 Felsenstein, J. (1986). Discussion: Jackknife, bootstrap and other
@@ -492,6 +508,14 @@ the correlation coefficient. *The American Statistician*, *42*(1),
 
 </div>
 
+<div id="ref-Liu-1988" class="csl-entry">
+
+Liu, R. Y. (1988). Bootstrap procedures under some non-i.i.d. Models.
+*The Annals of Statistics*, *16*(4), 1696–1708.
+<https://doi.org/10.1214/aos/1176351062>
+
+</div>
+
 <div id="ref-MacKinnon-White-1985" class="csl-entry">
 
 MacKinnon, J. G., & White, H. (1985). Some heteroskedasticity-consistent
@@ -630,6 +654,14 @@ Rogosa, D. R. (1980). A critique of cross-lagged correlation.
 Rubin, D. B. (1986). Statistics and causal inference: Comment: Which ifs
 have causal answers. *Journal of the American Statistical Association*,
 *81*(396), 961–962. <https://doi.org/10.2307/2289065>
+
+</div>
+
+<div id="ref-Rubin-Thayer-1982" class="csl-entry">
+
+Rubin, D. B., & Thayer, D. T. (1982). EM algorithms for ML factor
+analysis. *Psychometrika*, *47*(1), 69–76.
+<https://doi.org/10.1007/bf02293851>
 
 </div>
 
